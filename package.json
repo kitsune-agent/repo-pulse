@@ -1,0 +1,22 @@
+{
+  "name": "repo-pulse",
+  "version": "1.0.0",
+  "description": "Multi-repo health and activity CLI — your morning standup for code",
+  "type": "module",
+  "bin": {
+    "repo-pulse": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "dev": "bun run src/cli.ts"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "boxen": "^8.0.0",
+    "cli-table3": "^0.6.5"
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.9"
+  }
+}

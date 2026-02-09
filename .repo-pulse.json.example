@@ -1,0 +1,10 @@
+{
+  "scanDirs": ["~/Desktop/coding-projects"],
+  "githubEnabled": true,
+  "staleThresholdDays": 30,
+  "ignoreRepos": ["node_modules", ".DS_Store"],
+  "repoAliases": {
+    "8count": "8Count App",
+    "opm": "OP Price Tracker"
+  }
+}
